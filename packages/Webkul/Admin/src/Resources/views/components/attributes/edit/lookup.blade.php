@@ -41,7 +41,7 @@
             >
                 <!-- Input Container -->
                 <div
-                    class="relative flex items-center justify-between rounded border border-gray-200 p-2 hover:border-gray-400 focus:border-gray-400 dark:border-gray-800 dark:text-gray-300"
+                    class="relative flex items-center justify-between rounded border border-gray-200 p-2 hover:border-gray-400 focus:border-gray-400 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-300"
                     :class="{
                         'bg-gray-50': isDisabled,
                     }"

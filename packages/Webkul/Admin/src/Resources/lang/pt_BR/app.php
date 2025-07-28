@@ -1829,6 +1829,8 @@ return [
                 'created-at'          => 'Criado em',
                 'no'                  => 'Não',
                 'yes'                 => 'Sim',
+                'view'                => 'Visualizar',
+                'edit'                => 'Editar',
                 'delete'              => 'Excluir',
                 'mass-delete'         => 'Excluir em Massa',
                 'mass-update'         => 'Atualizar em Massa',

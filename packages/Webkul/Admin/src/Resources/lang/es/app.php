@@ -1943,6 +1943,8 @@ return [
                 'created-at'          => 'Creado En',
                 'no'                  => 'No',
                 'yes'                 => 'Sí',
+                'view'                => 'Ver',
+                'edit'                => 'Editar',
                 'delete'              => 'Eliminar',
                 'mass-delete'         => 'Eliminar en Masa',
                 'mass-update'         => 'Actualizar en Masa',
