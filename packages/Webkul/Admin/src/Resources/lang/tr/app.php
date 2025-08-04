@@ -1944,6 +1944,8 @@ return [
                 'created-at'          => 'Oluşturulma Tarihi',
                 'no'                  => 'Hayır',
                 'yes'                 => 'Evet',
+                'view'                => 'Görüntüle',
+                'edit'                => 'Düzenle',
                 'delete'              => 'Sil',
                 'mass-delete'         => 'Toplu Sil',
                 'mass-update'         => 'Toplu Güncelle',

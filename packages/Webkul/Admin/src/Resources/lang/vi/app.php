@@ -1839,6 +1839,8 @@ return [
                 'stage'               => 'Giai Đoạn',
                 'subject'             => 'Chủ Đề',
                 'tag-name'            => 'Tên Thẻ',
+                'view'                => 'Xem',
+                'edit'                => 'Chỉnh sửa',
                 'yes'                 => 'Có',
             ],
 

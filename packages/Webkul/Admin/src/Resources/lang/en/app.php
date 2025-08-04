@@ -1943,6 +1943,8 @@ return [
                 'created-at'          => 'Created At',
                 'no'                  => 'No',
                 'yes'                 => 'Yes',
+                'view'                => 'View',
+                'edit'                => 'Edit',
                 'delete'              => 'Delete',
                 'mass-delete'         => 'Mass Delete',
                 'mass-update'         => 'Mass Update',
