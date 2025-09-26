@@ -349,6 +349,8 @@ return [
                     'explore-all-matching-leads'    => '":query" (:count) ile eşleşen tüm müşterileri keşfet',
                     'explore-all-matching-contacts' => '":query" (:count) ile eşleşen tüm iletişimleri keşfet',
                     'explore-all-matching-quotes'   => '":query" (:count) ile eşleşen tüm teklifleri keşfet',
+                    'explore-all-settings'          => 'Tüm Ayarları Keşfet',
+                    'explore-all-configurations'    => 'Tüm Yapılandırmaları Keşfet',
                 ],
             ],
         ],
@@ -1013,14 +1015,15 @@ return [
         'marketing' => [
             'events' => [
                 'index' => [
-                    'create-btn'          => 'Etkinlik Oluştur',
-                    'title'               => 'Etkinlikler',
-                    'create-success'      => 'Etkinlik başarıyla oluşturuldu.',
-                    'update-success'      => 'Etkinlik başarıyla güncellendi.',
-                    'delete-success'      => 'Etkinlik başarıyla silindi.',
-                    'delete-failed'       => 'Etkinlik silinemedi.',
-                    'mass-delete-success' => 'Etkinlikler başarıyla silindi',
-                    'datagrid'            => [
+                    'create-btn'                         => 'Etkinlik Oluştur',
+                    'title'                              => 'Etkinlikler',
+                    'create-success'                     => 'Etkinlik başarıyla oluşturuldu.',
+                    'update-success'                     => 'Etkinlik başarıyla güncellendi.',
+                    'delete-success'                     => 'Etkinlik başarıyla silindi.',
+                    'delete-failed'                      => 'Etkinlik silinemedi.',
+                    'mass-delete-success'                => 'Etkinlikler başarıyla silindi',
+                    'delete-failed-associated-campaigns' => 'Etkinlik silinemiyor çünkü mevcut kampanyalarla ilişkili. Lütfen bu kampanyaları silmeden önce bağlantılarını kaldırın veya güncelleyin.',
+                    'datagrid'                           => [
                         'delete'      => 'Sil',
                         'edit'        => 'Düzenle',
                         'id'          => 'ID',
@@ -1809,6 +1812,13 @@ return [
                         'select'        => 'Seç',
                         'to'            => 'Kime',
                     ],
+                ],
+                'stages' => [
+                    'won-value'       => 'Kazanılan Değer',
+                    'closed-at'       => 'Kapanış Tarihi',
+                    'save-btn'        => 'Kaydet',
+                    'lost-reason'     => 'Kaybetme Nedeni',
+                    'need-more-info'  => 'Daha Fazla Bilgi Gerekiyor',
                 ],
             ],
             'view-switcher' => [

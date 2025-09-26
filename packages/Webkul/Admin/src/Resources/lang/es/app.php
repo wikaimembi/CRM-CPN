@@ -349,6 +349,8 @@ return [
                     'explore-all-matching-leads'    => 'Explorar todas las oportunidades que coinciden con ":query" (:count)',
                     'explore-all-matching-contacts' => 'Explorar todos los contactos que coinciden con ":query" (:count)',
                     'explore-all-matching-quotes'   => 'Explorar todas las cotizaciones que coinciden con ":query" (:count)',
+                    'explore-all-settings'          => 'Explorar todas las Configuraciones',
+                    'explore-all-configurations'    => 'Explorar todas las Configuraciones',
                 ],
             ],
         ],
@@ -1013,14 +1015,15 @@ return [
         'marketing' => [
             'events' => [
                 'index' => [
-                    'create-btn'          => 'Crear Evento',
-                    'title'               => 'Eventos',
-                    'create-success'      => 'Evento creado con éxito.',
-                    'update-success'      => 'Evento actualizado con éxito.',
-                    'delete-success'      => 'Evento eliminado con éxito.',
-                    'delete-failed'       => 'No se puede eliminar el evento.',
-                    'mass-delete-success' => 'Eventos eliminados con éxito',
-                    'datagrid'            => [
+                    'create-btn'                         => 'Crear Evento',
+                    'title'                              => 'Eventos',
+                    'create-success'                     => 'Evento creado con éxito.',
+                    'update-success'                     => 'Evento actualizado con éxito.',
+                    'delete-success'                     => 'Evento eliminado con éxito.',
+                    'delete-failed'                      => 'No se puede eliminar el evento.',
+                    'mass-delete-success'                => 'Eventos eliminados con éxito',
+                    'delete-failed-associated-campaigns' => 'No se puede eliminar el evento porque está asociado con campañas existentes. Por favor, desasocie o actualice esas campañas antes de eliminarlo.',
+                    'datagrid'                           => [
                         'delete'      => 'Eliminar',
                         'edit'        => 'Editar',
                         'id'          => 'ID',
@@ -1809,6 +1812,13 @@ return [
                         'select'        => 'Seleccionar',
                         'to'            => 'A',
                     ],
+                ],
+                'stages' => [
+                    'won-value'       => 'Valor Ganado',
+                    'closed-at'       => 'Cerrado El',
+                    'save-btn'        => 'Guardar',
+                    'lost-reason'     => 'Razón de Pérdida',
+                    'need-more-info'  => 'Necesita Más Información',
                 ],
             ],
             'view-switcher' => [

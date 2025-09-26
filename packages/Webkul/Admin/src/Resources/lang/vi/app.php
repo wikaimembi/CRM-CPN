@@ -349,6 +349,8 @@ return [
                     'explore-all-matching-leads'    => 'Khám phá tất cả khách hàng tiềm năng khớp với ":query" (:count)',
                     'explore-all-matching-contacts' => 'Khám phá tất cả liên hệ khớp với ":query" (:count)',
                     'explore-all-matching-quotes'   => 'Khám phá tất cả báo giá khớp với ":query" (:count)',
+                    'explore-all-settings'          => 'Khám phá tất cả Cài đặt',
+                    'explore-all-configurations'    => 'Khám phá tất cả Cấu hình',
                 ],
             ],
         ],
@@ -1013,14 +1015,15 @@ return [
         'marketing' => [
             'events' => [
                 'index' => [
-                    'create-btn'          => 'Tạo Sự kiện',
-                    'title'               => 'Sự kiện',
-                    'create-success'      => 'Sự kiện đã được tạo thành công.',
-                    'update-success'      => 'Sự kiện đã được cập nhật thành công.',
-                    'delete-success'      => 'Sự kiện đã được xóa thành công.',
-                    'delete-failed'       => 'Không thể xóa sự kiện.',
-                    'mass-delete-success' => 'Các sự kiện đã được xóa thành công',
-                    'datagrid'            => [
+                    'create-btn'                         => 'Tạo Sự kiện',
+                    'title'                              => 'Sự kiện',
+                    'create-success'                     => 'Sự kiện đã được tạo thành công.',
+                    'update-success'                     => 'Sự kiện đã được cập nhật thành công.',
+                    'delete-success'                     => 'Sự kiện đã được xóa thành công.',
+                    'delete-failed'                      => 'Không thể xóa sự kiện.',
+                    'mass-delete-success'                => 'Các sự kiện đã được xóa thành công',
+                    'delete-failed-associated-campaigns' => 'Không thể xóa sự kiện vì nó liên kết với các chiến dịch hiện có. Vui lòng tách hoặc cập nhật các chiến dịch đó trước khi xóa.',
+                    'datagrid'                           => [
                         'delete'      => 'Xóa',
                         'edit'        => 'Chỉnh sửa',
                         'id'          => 'ID',
@@ -1809,6 +1812,13 @@ return [
                         'select'        => 'Chọn',
                         'to'            => 'Đến',
                     ],
+                ],
+                'stages' => [
+                    'won-value'      => 'Giá trị đã thắng',
+                    'closed-at'      => 'Đã đóng vào',
+                    'save-btn'       => 'Lưu',
+                    'lost-reason'    => 'Lý do mất',
+                    'need-more-info' => 'Cần thêm thông tin',
                 ],
             ],
             'view-switcher' => [

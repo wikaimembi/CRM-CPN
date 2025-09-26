@@ -349,6 +349,8 @@ return [
                     'explore-all-matching-leads'    => 'استكشاف جميع العملاء المحتملين المطابقين لـ ":query" (:count)',
                     'explore-all-matching-contacts' => 'استكشاف جميع جهات الاتصال المطابقة لـ ":query" (:count)',
                     'explore-all-matching-quotes'   => 'استكشاف جميع عروض الأسعار المطابقة لـ ":query" (:count)',
+                    'explore-all-settings'          => 'استكشاف جميع الإعدادات',
+                    'explore-all-configurations'    => 'استكشاف جميع التكوينات',
                 ],
             ],
         ],
@@ -1013,14 +1015,15 @@ return [
         'marketing' => [
             'events' => [
                 'index' => [
-                    'create-btn'          => 'إنشاء حدث',
-                    'title'               => 'الأحداث',
-                    'create-success'      => 'تم إنشاء الحدث بنجاح.',
-                    'update-success'      => 'تم تحديث الحدث بنجاح.',
-                    'delete-success'      => 'تم حذف الحدث بنجاح.',
-                    'delete-failed'       => 'لا يمكن حذف الحدث.',
-                    'mass-delete-success' => 'تم حذف الأحداث بنجاح',
-                    'datagrid'            => [
+                    'create-btn'                         => 'إنشاء حدث',
+                    'title'                              => 'الأحداث',
+                    'create-success'                     => 'تم إنشاء الحدث بنجاح.',
+                    'update-success'                     => 'تم تحديث الحدث بنجاح.',
+                    'delete-success'                     => 'تم حذف الحدث بنجاح.',
+                    'delete-failed'                      => 'لا يمكن حذف الحدث.',
+                    'mass-delete-success'                => 'تم حذف الأحداث بنجاح',
+                    'delete-failed-associated-campaigns' => 'لا يمكن حذف الحدث لأنه مرتبط بحملات موجودة. يرجى فصل أو تحديث هذه الحملات قبل الحذف.',
+                    'datagrid'                           => [
                         'delete'      => 'حذف',
                         'edit'        => 'تحرير',
                         'id'          => 'المعرف',
@@ -1809,6 +1812,13 @@ return [
                         'select'        => 'اختر',
                         'to'            => 'إلى',
                     ],
+                ],
+                'stages' => [
+                    'won-value'       => 'قيمة الربح',
+                    'closed-at'       => 'أغلقت في',
+                    'save-btn'        => 'حفظ',
+                    'lost-reason'     => 'سبب الفقدان',
+                    'need-more-info'  => 'تحتاج إلى مزيد من التفاصيل',
                 ],
             ],
             'view-switcher' => [

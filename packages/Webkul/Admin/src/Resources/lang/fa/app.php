@@ -349,6 +349,8 @@ return [
                     'explore-all-matching-leads'    => 'کاوش در تمامی سرنخ‌های مطابق ":query" (:count)',
                     'explore-all-matching-contacts' => 'کاوش در تمامی مخاطبین مطابق ":query" (:count)',
                     'explore-all-matching-quotes'   => 'کاوش در تمامی پیشنهادات مطابق ":query" (:count)',
+                    'explore-all-settings'          => 'کاوش در تمامی تنظیمات',
+                    'explore-all-configurations'    => 'کاوش در تمامی پیکربندی‌ها',
                 ],
             ],
         ],
@@ -1013,14 +1015,15 @@ return [
         'marketing' => [
             'events' => [
                 'index' => [
-                    'create-btn'          => 'ایجاد رویداد',
-                    'title'               => 'رویدادها',
-                    'create-success'      => 'رویداد با موفقیت ایجاد شد.',
-                    'update-success'      => 'رویداد با موفقیت به‌روزرسانی شد.',
-                    'delete-success'      => 'رویداد با موفقیت حذف شد.',
-                    'delete-failed'       => 'رویداد قابل حذف نیست.',
-                    'mass-delete-success' => 'رویدادها با موفقیت حذف شدند',
-                    'datagrid'            => [
+                    'create-btn'                         => 'ایجاد رویداد',
+                    'title'                              => 'رویدادها',
+                    'create-success'                     => 'رویداد با موفقیت ایجاد شد.',
+                    'update-success'                     => 'رویداد با موفقیت به‌روزرسانی شد.',
+                    'delete-success'                     => 'رویداد با موفقیت حذف شد.',
+                    'delete-failed'                      => 'رویداد قابل حذف نیست.',
+                    'mass-delete-success'                => 'رویدادها با موفقیت حذف شدند',
+                    'delete-failed-associated-campaigns' => 'رویداد قابل حذف نیست زیرا با کمپین‌های موجود مرتبط است. لطفاً ابتدا آن‌ها را جدا کرده یا به‌روزرسانی کنید.',
+                    'datagrid'                           => [
                         'delete'      => 'حذف',
                         'edit'        => 'ویرایش',
                         'id'          => 'شناسه',
@@ -1809,6 +1812,13 @@ return [
                         'select'        => 'انتخاب',
                         'to'            => 'تا',
                     ],
+                ],
+                'stages' => [
+                    'won-value'       => 'ارزش برنده',
+                    'closed-at'       => 'بسته شده در',
+                    'save-btn'        => 'ذخیره',
+                    'lost-reason'     => 'دلیل از دست دادن',
+                    'need-more-info'  => 'تحتاج إلى مزيد من التفاصيل',
                 ],
             ],
             'view-switcher' => [
